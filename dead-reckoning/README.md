@@ -20,7 +20,7 @@ Pilot the steam-cutter *SS Albatross* across three escalating fog-choked sectors
 
 ```bash
 make run    # Stage SDK fonts, compile DeadReckoning.pdx, and open Playdate Simulator
-make dist   # Build stripped dist/DeadReckoning-v1.0.1.pdx.zip for sideloading / release
+make dist   # Build stripped dist/DeadReckoning-v1.0.2.pdx.zip for sideloading / release
 make test   # Run standalone Lua 5.4 simulation, Endless & Daily tests (124 assertions)
 ```
 

@@ -20,7 +20,7 @@ Run an underground cellar press printing *THE VELVET MOTH* across **5 escalating
 
 ```bash
 make run    # Stage SDK fonts, compile Broadsheet.pdx, and open Playdate Simulator
-make dist   # Build stripped dist/Broadsheet-v1.0.1.pdx.zip for sideloading / release
+make dist   # Build stripped dist/Broadsheet-v1.0.2.pdx.zip for sideloading / release
 make test   # Run standalone Lua 5.4 synergy, ink-physics & Endless tests (37 assertions)
 ```
 

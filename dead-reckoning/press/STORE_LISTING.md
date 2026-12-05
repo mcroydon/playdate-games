@@ -2,8 +2,8 @@
 
 - **Title:** Dead Reckoning
 - **Bundle ID:** `com.postneo.deadreckoning`
-- **Version:** `1.0.1` (Build `2`)
-- **Release Package:** `dist/DeadReckoning-v1.0.1.pdx.zip`
+- **Version:** `1.0.2` (Build `3`)
+- **Release Package:** `dist/DeadReckoning-v1.0.2.pdx.zip`
 - **Press Assets Included:** `press/cover_630x500.png`, `press/gameplay.gif`, `press/screenshots/*.png`
 
 ---
@@ -37,7 +37,7 @@ Salvage derelict wrecks, upgrade your brass instruments at Lighthouse Ports, pus
 ---
 
 ## Playdate Catalog Submission Notes
-- **Hardware Tested:** Test `dist/DeadReckoning-v1.0.1.pdx.zip` on your physical Playdate (including System Menu → **Tilt Horizon** on/off, stereo headphones for hydrophone panning, and crank dock/undock feel).
+- **Hardware Tested:** Test `dist/DeadReckoning-v1.0.2.pdx.zip` on your physical Playdate (including System Menu → **Tilt Horizon** on/off, stereo headphones for hydrophone panning, and crank dock/undock feel).
 - **Mandatory GIF:** Attach `press/gameplay.gif` (`800×480`, 150 KB).
 - **Launcher Polish Included:** Static `card.png`, 8-frame animated `card-highlighted/`, `32×32` `icon.png`, `launchImage.png`, custom `wrapping-pattern.png`, and custom `launch.wav` foghorn chime.
 - **AI Disclosure Draft:** *Code, procedural 1-bit rendering, procedural audio synthesis, and packaging were developed collaboratively with AI assistance (Antigravity / Gemini) and reviewed, tested, and packaged by Matt Croydon.*

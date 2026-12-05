@@ -2,7 +2,7 @@ SDK_PATH ?= $(or $(PLAYDATE_SDK_PATH),$(HOME)/Developer/PlaydateSDK)
 PDC := $(SDK_PATH)/bin/pdc
 SIMULATOR := $(SDK_PATH)/bin/Playdate Simulator.app
 OUT := Bolo.pdx
-VERSION := 1.0.1
+VERSION := 1.0.2
 DIST_ZIP := dist/Bolo-v$(VERSION).pdx.zip
 
 .PHONY: all fonts build run dist test clean

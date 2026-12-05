@@ -2,8 +2,8 @@
 
 - **Title:** Interference
 - **Bundle ID:** `com.postneo.interference`
-- **Version:** `1.0.1` (Build `2`)
-- **Release Package:** `dist/Interference-v1.0.1.pdx.zip`
+- **Version:** `1.0.2` (Build `3`)
+- **Release Package:** `dist/Interference-v1.0.2.pdx.zip`
 - **Press Assets Included:** `press/cover_630x500.png`, `press/gameplay.gif`, `press/screenshots/*.png`
 
 ---
@@ -28,14 +28,14 @@ Step up to the Ministry's optical bench and crack **15 classified espionage doss
 ## Playdate Catalog Accessibility Disclosure (Ready to Paste)
 - **Inputs:** Uses D-pad, A/B buttons, and Crank. 100% playable without the crank: open **System Menu → Input: Buttons** to toggle D-pad between Slide and Rotate with **A**, and clamp plates with **B** (zero simultaneous button-chording required).
 - **Holding Buttons:** Optional—short D-pad taps nudge plates smoothly with no required held chords.
-- **Precision & Reaction Time:** Zero timers or time pressure. Generous alignment tolerances (`±3–4 px`, `±6–9°`) with real-time `FOCUS %` readout and resonance bar make fine vernier locking comfortable at any pace.
+- **Precision & Reaction Time:** Zero timers or time pressure. Precision optical alignment (`±1.5–2.2 px`, `±2.5–3.5°`) is assisted by automatic **Vernier fine-tuning** (controls smoothly gear down near focus), real-time `FOCUS %` readout, and the resonance bar.
 - **Audio:** Not required. Live visual interference resolution, the `FOCUS %` meter, resonance bar, and `[READY]` clamp indicator convey full state silently.
 - **Flashing & Motion:** Fully respects Playdate's system **Reduce Flashing** setting (stabilizes title/bench grating shimmer and suppresses any high-frequency flicker).
 
 ---
 
 ## Playdate Catalog Submission Notes
-- **Hardware Tested:** Test `dist/Interference-v1.0.1.pdx.zip` on physical Playdate hardware to experience the optical clarity of 1-bit XOR static snapping into sharp text on the reflective LCD.
+- **Hardware Tested:** Test `dist/Interference-v1.0.2.pdx.zip` on physical Playdate hardware to experience the optical clarity of 1-bit XOR static snapping into sharp text on the reflective LCD.
 - **Mandatory GIF:** Attach `press/gameplay.gif` (`800×480`).
 - **Launcher Polish Included:** Static `card.png`, 8-frame animated concentric moiré `card-highlighted/`, `32×32` `icon.png`, `launchImage.png`, diagonal optical grating `wrapping-pattern.png`, and custom `launch.wav` vernier crystal lock chime.
 - **AI Disclosure Draft:** *Code, procedural 1-bit optical graphics, procedural audio synthesis, and packaging were developed collaboratively with AI assistance (Antigravity / Gemini) and reviewed, tested, and packaged by Matt Croydon.*

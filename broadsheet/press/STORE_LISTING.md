@@ -2,8 +2,8 @@
 
 - **Title:** Broadsheet
 - **Bundle ID:** `com.postneo.broadsheet`
-- **Version:** `1.0.1` (Build `2`)
-- **Release Package:** `dist/Broadsheet-v1.0.1.pdx.zip`
+- **Version:** `1.0.2` (Build `3`)
+- **Release Package:** `dist/Broadsheet-v1.0.2.pdx.zip`
 - **Press Assets Included:** `press/cover_630x500.png`, `press/gameplay.gif`, `press/screenshots/*.png`
 
 ---
@@ -35,7 +35,7 @@ Run an underground cellar letterpress printing *THE VELVET MOTH* across **5 esca
 ---
 
 ## Playdate Catalog Submission Notes
-- **Hardware Tested:** Test `dist/Broadsheet-v1.0.1.pdx.zip` on your physical Playdate to verify crank speed sweet-spot feel during Press Runs and magnetic dock concealment during Inspector knocks.
+- **Hardware Tested:** Test `dist/Broadsheet-v1.0.2.pdx.zip` on your physical Playdate to verify crank speed sweet-spot feel during Press Runs and magnetic dock concealment during Inspector knocks.
 - **Mandatory GIF:** Attach `press/gameplay.gif` (`800×480`, 112 KB).
 - **Launcher Polish Included:** Static `card.png`, 8-frame animated ink-roller `card-highlighted/`, `32×32` `icon.png`, `launchImage.png`, vintage Velvet Moth newspaper `wrapping-pattern.png`, and custom `launch.wav` carriage-bell chime.
 - **AI Disclosure Draft:** *Code, procedural 1-bit woodcut art, procedural audio synthesis, and packaging were developed collaboratively with AI assistance (Antigravity / Gemini) and reviewed, tested, and packaged by Matt Croydon.*

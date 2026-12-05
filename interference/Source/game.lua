@@ -105,14 +105,22 @@ function Game.update(st, dt, moveX, moveY, crankDelta, isDocked)
     end
 
     local ly = st.def.layers[st.layerIdx]
-    local slideSpeed = 38.0
+    -- Automatic Vernier Fine-Tuning: gear down smoothly near focus for surgical optical alignment!
+    local vernier = 1.0
+    if st.resonance > 0.65 then
+        local t = Game.clamp((st.resonance - 0.65) / 0.35, 0, 1)
+        vernier = 1.0 - t * 0.60 -- 1.0x cruising -> 0.40x vernier micro-adjustment
+    end
+    local slideSpeed = 38.0 * vernier
+    local crankScale = 0.65 * vernier
+
     if math.abs(moveX or 0) > 0.05 or math.abs(moveY or 0) > 0.05 then
         st.plateX = Game.clamp(st.plateX + (moveX or 0) * slideSpeed * dt, -28, 28)
         st.plateY = Game.clamp(st.plateY + (moveY or 0) * slideSpeed * dt, -24, 24)
     end
 
     if ly.needsAngle and (not isDocked) and math.abs(crankDelta or 0) > 0.05 then
-        st.plateAngle = Game.wrapAngle(st.plateAngle + crankDelta * 0.65)
+        st.plateAngle = Game.wrapAngle(st.plateAngle + crankDelta * crankScale)
         Game.pushEvent(st, "crank_tick", { delta = crankDelta, res = st.resonance })
     end
 

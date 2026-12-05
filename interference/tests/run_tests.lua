@@ -81,6 +81,25 @@ do
     local wrongChoice = (st.def.answerIdx == 1) and 2 or 1
     assertTrue(Game.submitVerdict(st, wrongChoice) == false and st.wrongGuesses == 1, "Wrong verdict tracked")
     assertTrue(Game.submitVerdict(st, st.def.answerIdx) == true and st.solved == true, "Correct verdict closes case")
+
+    -- Verify tightened optical tolerances & Vernier fine-tuning near focus
+    local stV = Game.newCaseState(1) -- A-1 Plate A (XOR, tolPos = 2.2)
+    local lyA = stV.def.layers[1]
+    stV.plateX = lyA.targetX + 3.2
+    stV.plateY = lyA.targetY
+    Game.recomputeResonance(stV)
+    assertTrue(stV.inLockZone == false, "3.2px off does NOT prematurely lock")
+
+    -- Compare slide speed far from focus vs near focus (Vernier fine-tuning!)
+    local stFar = Game.newCaseState(1)
+    local xFar0 = stFar.plateX
+    Game.update(stFar, 0.1, 1, 0, 0, false)
+    local deltaFar = math.abs(stFar.plateX - xFar0)
+
+    local xNear0 = stV.plateX
+    Game.update(stV, 0.1, -1, 0, 0, false)
+    local deltaNear = math.abs(stV.plateX - xNear0)
+    assertTrue(deltaNear < deltaFar * 0.65, "Vernier fine-tuning slows slide speed near focus")
 end
 
 print("=== 3b. Daily Intercept Determinism & Full 3-Plate Solve ===")

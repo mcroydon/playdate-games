@@ -213,12 +213,14 @@ function Optical.drawBench(st, reduceFlash, btnRotateMode)
         Optical.plateA:draw(VIEW_X, VIEW_Y)
 
         -- Draw Movable Transparency Plate B with TRUE 1-BIT XOR INTERFERENCE!
-        local dx = math.floor(st.plateX - ly.targetX)
-        local dy = math.floor(st.plateY - ly.targetY)
+        local rawDx = st.plateX - ly.targetX
+        local rawDy = st.plateY - ly.targetY
         local dAng = ly.needsAngle and Game.angleDiff(ly.targetAngle, st.plateAngle) or 0
+        local dx = math.floor(rawDx + 0.5)
+        local dy = math.floor(rawDy + 0.5)
 
-        -- When within lock zone, snap visual alignment cleanly to 0 for razor-sharp reveal!
-        if st.inLockZone then
+        -- Sub-pixel optical deadband only (<= 1.1 px & <= 1.1 deg) so static & fringes dissolve organically!
+        if math.abs(rawDx) <= 1.1 and math.abs(rawDy) <= 1.1 and math.abs(dAng) <= 1.1 then
             dx, dy, dAng = 0, 0, 0
         elseif reduceFlash then
             dx = math.floor(dx * 0.5) * 2

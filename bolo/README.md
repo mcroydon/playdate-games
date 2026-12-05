@@ -20,7 +20,7 @@ Spin a weighted magnetic grapple with the Crank, catch drifting **Plasma Orbs** 
 
 ```bash
 make run    # Stage SDK fonts, compile Bolo.pdx, and open Playdate Simulator
-make dist   # Build stripped dist/Bolo-v1.0.1.pdx.zip for sideloading / release
+make dist   # Build stripped dist/Bolo-v1.0.2.pdx.zip for sideloading / release
 make test   # Run standalone Lua 5.4 tether-physics, Daily & render tests (29 assertions)
 ```
 

@@ -2,8 +2,8 @@
 
 - **Title:** Bolo
 - **Bundle ID:** `com.postneo.bolo`
-- **Version:** `1.0.1` (Build `2`)
-- **Release Package:** `dist/Bolo-v1.0.1.pdx.zip`
+- **Version:** `1.0.2` (Build `3`)
+- **Release Package:** `dist/Bolo-v1.0.2.pdx.zip`
 - **Press Assets Included:** `press/cover_630x500.png`, `press/gameplay.gif`, `press/screenshots/*.png`
 
 ---
@@ -35,7 +35,7 @@ Pilot a magnetic tether-drone inside a brutalist 1-bit reactor arena running at 
 ---
 
 ## Playdate Catalog Submission Notes
-- **Hardware Tested:** Test `dist/Bolo-v1.0.1.pdx.zip` on physical Playdate hardware to feel the 50 FPS crank gearing, tangential release timing, and reverse-crank Yo-Yo Parry responsiveness.
+- **Hardware Tested:** Test `dist/Bolo-v1.0.2.pdx.zip` on physical Playdate hardware to feel the 50 FPS crank gearing, tangential release timing, and reverse-crank Yo-Yo Parry responsiveness.
 - **Mandatory GIF:** Attach `press/gameplay.gif` (`800×480`).
 - **Launcher Polish Included:** Static `card.png`, 8-frame animated spinning tether-whip `card-highlighted/`, `32×32` `icon.png`, `launchImage.png`, isometric reactor hexagon `wrapping-pattern.png`, and custom `launch.wav` centrifugal synth whip chime.
 - **AI Disclosure Draft:** *Code, procedural 1-bit brutalist graphics, procedural audio synthesis, and packaging were developed collaboratively with AI assistance (Antigravity / Gemini) and reviewed, tested, and packaged by Matt Croydon.*

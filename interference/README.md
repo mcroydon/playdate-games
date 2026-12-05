@@ -27,8 +27,8 @@ Crack **15 classified espionage cases across 3 distinct Investigation Lines** on
 
 ```bash
 make run    # Stage SDK fonts, compile Interference.pdx, and open Playdate Simulator
-make dist   # Build stripped dist/Interference-v1.0.1.pdx.zip for sideloading / release
-make test   # Run standalone Lua 5.4 alignment, Daily & render tests (176 assertions)
+make dist   # Build stripped dist/Interference-v1.0.2.pdx.zip for sideloading / release
+make test   # Run standalone Lua 5.4 alignment, Daily & render tests (178 assertions)
 ```
 
 *(Requires the [Playdate SDK](https://play.date/dev/) at `~/Developer/PlaydateSDK` or `PLAYDATE_SDK_PATH`.)*

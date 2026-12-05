@@ -20,7 +20,7 @@ A 1-bit sundial shadow-stealth puzzle game for Panic's Playdate (`com.postneo.gn
 
 ```bash
 make run    # Stage SDK fonts, compile Gnomon.pdx, and open Playdate Simulator
-make dist   # Build stripped dist/Gnomon-v1.0.1.pdx.zip for sideloading / release
+make dist   # Build stripped dist/Gnomon-v1.0.2.pdx.zip for sideloading / release
 make test   # Run standalone Lua 5.4 geometry, procedural & stealth tests (132 assertions)
 ```
 

@@ -2,8 +2,8 @@
 
 - **Title:** Gnomon
 - **Bundle ID:** `com.postneo.gnomon`
-- **Version:** `1.0.1` (Build `2`)
-- **Release Package:** `dist/Gnomon-v1.0.1.pdx.zip`
+- **Version:** `1.0.2` (Build `3`)
+- **Release Package:** `dist/Gnomon-v1.0.2.pdx.zip`
 - **Press Assets Included:** `press/cover_630x500.png`, `press/gameplay.gif`, `press/screenshots/*.png`
 
 ---
@@ -37,7 +37,7 @@ Play as the Umbra Courier across **8 handcrafted architectural courtyards**—fr
 ---
 
 ## Playdate Catalog Submission Notes
-- **Hardware Tested:** Test `dist/Gnomon-v1.0.1.pdx.zip` on your physical Playdate across all 8 courtyards (use System Menu → **Court** to jump directly to any level and verify 45 FPS smoothness & Eclipse inversion).
+- **Hardware Tested:** Test `dist/Gnomon-v1.0.2.pdx.zip` on your physical Playdate across all 8 courtyards (use System Menu → **Court** to jump directly to any level and verify 45 FPS smoothness & Eclipse inversion).
 - **Mandatory GIF:** Attach `press/gameplay.gif` (`800×480`, 208 KB).
 - **Launcher Polish Included:** Static `card.png`, 8-frame animated 360° shadow `card-highlighted/`, `32×32` `icon.png`, `launchImage.png`, Escher monolith `wrapping-pattern.png`, and custom `launch.wav` sundial chime.
 - **AI Disclosure Draft:** *Code, level geometry, procedural 1-bit shadow rendering, procedural audio synthesis, and packaging were developed collaboratively with AI assistance (Antigravity / Gemini) and reviewed, tested, and packaged by Matt Croydon.*
