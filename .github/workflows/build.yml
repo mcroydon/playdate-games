@@ -1,0 +1,94 @@
+name: Test & Build Playdate Collection
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Lua 5.4 Syntax & Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Lua 5.4
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.4
+          if ! command -v lua >/dev/null 2>&1; then
+            sudo ln -sf "$(command -v lua5.4)" /usr/local/bin/lua
+          fi
+          if ! command -v luac >/dev/null 2>&1; then
+            sudo ln -sf "$(command -v luac5.4)" /usr/local/bin/luac
+          fi
+          lua -v
+
+      - name: Syntax check all Lua files
+        run: |
+          find dead-reckoning gnomon broadsheet interference bolo \
+            -name '*.lua' -print0 | xargs -0 -n 1 luac -p
+
+      - name: Run all 5 unit test suites
+        run: make test
+
+  build:
+    name: Build All 5 Playdate Releases
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Playdate SDK
+        uses: idleberg/setup-playdate-sdk@v4
+
+      - name: Verify Playdate SDK & compiler
+        run: |
+          echo "PLAYDATE_SDK_PATH=$PLAYDATE_SDK_PATH"
+          pdc --version
+
+      - name: Build stripped .pdx.zip archives
+        run: |
+          make dist
+          ls -lh */dist/*.pdx.zip
+
+      - name: Upload Playdate release artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: playdate-collection-pdx-zips
+          path: '*/dist/*.pdx.zip'
+          retention-days: 30
+
+  release:
+    name: Publish GitHub Release (on v* tag)
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download built .pdx.zip artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: playdate-collection-pdx-zips
+          path: release-zips
+
+      - name: Flatten release archives
+        run: |
+          mkdir -p release-files
+          find release-zips -name '*.pdx.zip' -exec cp {} release-files/ \;
+          ls -lh release-files
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release-files/*.pdx.zip
+          generate_release_notes: true

@@ -1,0 +1,49 @@
+# macOS / OS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+
+# Compiled Playdate bundles, binaries & release archives
+*.pdx
+*.pdx/
+*.pdx.zip
+*.pdz
+*.pdi
+*.pft
+*.pda
+*.pdv
+dist/
+build/
+
+# Playdate SDK fonts (staged automatically from local Playdate SDK at build time;
+# excluded from git to respect Panic's Playdate SDK license)
+Source/fonts/
+*/Source/fonts/
+
+# C / native build artifacts (if C extensions are added later)
+*.o
+*.d
+*.a
+*.so
+*.dylib
+*.dll
+*.elf
+CMakeFiles/
+CMakeCache.txt
+
+# Secrets & local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Editor / temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*~

@@ -1,0 +1,8 @@
+name=Gnomon
+author=Matt Croydon
+description=Orbit the sun with the crank to swing 1-bit shadows across 8 courtyards, Endless Shadow Gauntlet, and Daily Sundial challenges.
+bundleID=com.postneo.gnomon
+version=1.0.1
+buildNumber=2
+imagePath=launcher
+launchSoundPath=sounds/launch

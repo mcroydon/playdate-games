@@ -1,0 +1,8 @@
+name=Interference
+author=Matt Croydon
+description=Align 1-bit visual cryptography and moire plates across 15 espionage cases, 3 investigation lines, and a daily cipher.
+bundleID=com.postneo.interference
+version=1.0.1
+buildNumber=2
+imagePath=launcher
+launchSoundPath=sounds/launch

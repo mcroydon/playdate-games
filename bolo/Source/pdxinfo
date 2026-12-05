@@ -1,0 +1,8 @@
+name=Bolo
+author=Matt Croydon
+description=50 FPS centrifugal tether-whip arcade with Arcade & Daily Reactor Challenges. Crank to spin, catch orbs & bolts, slingshot along the tangent.
+bundleID=com.postneo.bolo
+version=1.0.1
+buildNumber=2
+imagePath=launcher
+launchSoundPath=sounds/launch

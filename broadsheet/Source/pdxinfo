@@ -1,0 +1,8 @@
+name=Broadsheet
+author=Matt Croydon
+description=Compose illicit 1-bit newspapers with spatial synergies, crank crisp ink past the Censor across 5 nights + Endless Edition.
+bundleID=com.postneo.broadsheet
+version=1.0.1
+buildNumber=2
+imagePath=launcher
+launchSoundPath=sounds/launch
